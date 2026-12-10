@@ -305,7 +305,6 @@ vim.keymap.set('n', '<leader>cr', function()
   require('codereview').check_cpp()
 end, { desc = '[<leader>cr] execute a cpp code review' })
 
-vim.keymap.set('n', '-', '<CMD>Oil<CR>', { desc = 'Open parent directory' })
 vim.diagnostic.config { virtual_text = true }
 
 -- [[ Basic Autocommands ]]
@@ -348,7 +347,6 @@ vim.pack.add {
   'https://github.com/folke/which-key.nvim',
   'https://github.com/dlyongemallo/diffview.nvim',
   'https://github.com/nvim-mini/mini.nvim',
-  'https://github.com/stevearc/oil.nvim',
   'https://github.com/nvim-treesitter/nvim-treesitter',
 }
 
@@ -403,7 +401,6 @@ vim.schedule(function()
     return '%2l:%-2v'
   end
 
-  require('oil').setup()
   require('nvim-treesitter').setup {
     auto_install = true,
     highlight = {
