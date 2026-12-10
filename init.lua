@@ -305,6 +305,8 @@ vim.keymap.set('n', '<leader>cr', function()
   require('codereview').check_cpp()
 end, { desc = '[<leader>cr] execute a cpp code review' })
 
+require('dir_edit').setup()
+
 vim.diagnostic.config { virtual_text = true }
 
 -- [[ Basic Autocommands ]]
