@@ -19,8 +19,8 @@ M.check_cpp = function()
   })
 
   local lines = {}
-  -- github-copilot/gpt-5.3-codex siemens/qwen-3.6-27b
-  vim.system({ 'opencode', 'run', '"/code-review-cpp-vim mach ein code review"', '-m', 'github-copilot/gpt-6-luna' }, {
+  -- github-copilot/gpt-6-luna
+  vim.system({ 'opencode', 'run', '"/code-review-cpp-vim mach ein code review"', '-m', 'github-copilot/claude-opus-5.5' }, {
     text = true,
 
     stdout = function(_, data)
